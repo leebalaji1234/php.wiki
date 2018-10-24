@@ -1,0 +1,1 @@
+https://stash.kopano.io/projects/KW/repos/kopano-webapp/browse/client/tinymce-plugins
