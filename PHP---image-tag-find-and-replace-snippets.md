@@ -24,3 +24,7 @@ print_r($src);`
 
 $str = preg_replace("/(src=\")(.*)(\/wp-content)/", "$1http://example.com$3", $str);
 echo $str;exit;`
+
+> $str = 'src="http://www.bob.com/co/02/wp-content/uploads/2014/07/david_hasselhoff_at_the_dome_5.jpg"'; 
+
+> preg_replace("/(src=\")(.*)(\/wp-content)/", "http://example.com", $str);
